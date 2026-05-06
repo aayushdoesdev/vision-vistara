@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Projects — Vision Vistara</title>
+<meta name="description" content="Mandates we run. Numbers we publish. Selected projects across Bilaspur, Raipur, and Naya Raipur." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css" />
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink:'#0E0F0C', ink2:'#1A1B17',
+        ivory:'#F5F1EA', ivory2:'#EAE3D6', ivory3:'#D6CDB9',
+        amber:'#D97706', amber2:'#B45309', rule:'#2A2B26',
+      },
+      fontFamily: {
+        serif:['Fraunces','serif'],
+        sans:['IBM Plex Sans','system-ui','sans-serif'],
+        mono:['IBM Plex Mono','monospace'],
+      }
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-ivory text-ink">
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-ivory/85 backdrop-blur-md border-b border-ink/10">
+  <div class="max-w-[1400px] mx-auto px-5 md:px-10 h-16 md:h-20 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <div class="w-8 h-8 bg-ink relative grid place-items-center">
+        <div class="w-3 h-3 border border-ivory rotate-45"></div>
+      </div>
+      <div class="leading-tight">
+        <div class="display text-lg md:text-xl font-medium">Vision Vistara</div>
+        <div class="eyebrow text-ink/60 -mt-1 hidden md:block">Mandate · Marketing · Momentum</div>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8 text-sm">
+      <a href="about.html"     class="navlink">About</a>
+      <a href="services.html"  class="navlink">Services</a>
+      <a href="projects.html"  class="navlink active">Projects</a>
+      <a href="builders.html"  class="navlink">For Builders</a>
+      <a href="contact.html"   class="navlink">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="hidden md:inline-flex btn-primary px-5 py-3 text-sm tracking-wide">Book a Mandate Call →</a>
+      <button id="menuBtn" class="lg:hidden w-10 h-10 grid place-items-center border border-ink/20" aria-label="Menu">
+        <div class="space-y-1.5">
+          <div class="w-5 h-px bg-ink"></div>
+          <div class="w-5 h-px bg-ink"></div>
+        </div>
+      </button>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu lg:hidden fixed inset-0 top-16 bg-ink text-ivory z-40 px-6 py-12">
+    <nav class="flex flex-col gap-6 text-2xl display">
+      <a href="about.html"    class="mobile-link">01 — About</a>
+      <a href="services.html" class="mobile-link">02 — Services</a>
+      <a href="projects.html" class="mobile-link">03 — Projects</a>
+      <a href="builders.html" class="mobile-link">04 — For Builders</a>
+      <a href="contact.html"  class="mobile-link">05 — Contact</a>
+      <a href="contact.html"  class="mobile-link mt-6 inline-block btn-ghost-dark px-6 py-4 text-base text-center">Book a Mandate Call →</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bg-ink text-ivory pt-28 md:pt-36 pb-16 md:pb-24 relative overflow-hidden">
+  <div class="absolute inset-0 opacity-[0.05]" style="background-image:linear-gradient(#F5F1EA 1px, transparent 1px), linear-gradient(90deg, #F5F1EA 1px, transparent 1px); background-size: 80px 80px;"></div>
+  <div class="max-w-[1400px] mx-auto px-5 md:px-10 relative">
+    <div class="eyebrow text-amber mb-8">∎ 03 — Projects</div>
+    <div class="grid lg:grid-cols-12 gap-8 items-end">
+      <div class="lg:col-span-9">
+        <h1 class="display text-4xl sm:text-6xl md:text-7xl lg:text-[88px] leading-[0.95] font-light">
+          Mandates we run. <span class="italic">Numbers we publish.</span>
+        </h1>
+      </div>
+      <div class="lg:col-span-3 lg:pb-3">
+        <p class="text-ivory/75 text-base leading-relaxed">Selected projects from our active mandate book across Bilaspur, Raipur, and Naya Raipur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="grain bg-ivory py-16 md:py-24">
+  <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+    <!-- Tabs -->
+    <div class="flex flex-wrap gap-2 mb-12 border-b border-ink/15 pb-6">
+      <button class="proj-tab active px-5 py-2 text-sm tracking-wider border border-ink" data-tab="ongoing">Ongoing</button>
+      <button class="proj-tab px-5 py-2 text-sm tracking-wider border border-ink" data-tab="upcoming">Upcoming</button>
+      <button class="proj-tab px-5 py-2 text-sm tracking-wider border border-ink" data-tab="completed">Completed</button>
+    </div>
+
+    <!-- ONGOING -->
+    <div class="proj-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6" data-pane="ongoing">
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Bilaspur · Sarkanda</div>
+          <h3 class="display text-3xl font-light mb-3">Arpa Heights — Tower B</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">3 &amp; 4 BHK premium residential. 142 units. Mandate signed Q1, launched Q2.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">Full sales mandate · Performance + retainer · Channel network led</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">68%</div><div class="eyebrow text-ivory/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">7M</div><div class="eyebrow text-ivory/50 mt-1">Since launch</div></div>
+          <div><div class="numeral text-2xl">₹89Cr</div><div class="eyebrow text-ivory/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Raipur · Bhatagaon</div>
+          <h3 class="display text-3xl font-light mb-3">Vistara Residences</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">Boutique 2 &amp; 3 BHK. 84 units. Pre-launch EOI ran for 60 days before public open.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">Full sales + brand · Pre-launch EOI funnel · Performance commercials</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">52%</div><div class="eyebrow text-ivory/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">4M</div><div class="eyebrow text-ivory/50 mt-1">Since launch</div></div>
+          <div><div class="numeral text-2xl">₹47Cr</div><div class="eyebrow text-ivory/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Naya Raipur · Sector 27</div>
+          <h3 class="display text-3xl font-light mb-3">The Capital Greens</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">Township plots — 4.2 acre Phase 1. 96 plots. Channel network led 62% of bookings.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">Plot mandate · CN-led model · 28-broker rollout</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">81%</div><div class="eyebrow text-ivory/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">9M</div><div class="eyebrow text-ivory/50 mt-1">Since launch</div></div>
+          <div><div class="numeral text-2xl">₹62Cr</div><div class="eyebrow text-ivory/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Bilaspur · Mungeli Road</div>
+          <h3 class="display text-3xl font-light mb-3">Royal Orchid Residency</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">2 &amp; 3 BHK affordable-premium. 196 units. Mid-mandate, scaling Phase 2 launch.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">Lead engine + CN · Hindi-first creative · Local cable + digital</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">44%</div><div class="eyebrow text-ivory/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">5M</div><div class="eyebrow text-ivory/50 mt-1">Since launch</div></div>
+          <div><div class="numeral text-2xl">₹71Cr</div><div class="eyebrow text-ivory/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Raipur · Shankar Nagar</div>
+          <h3 class="display text-3xl font-light mb-3">Pinnacle Square</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">Mixed-use commercial · 1.1L sq.ft retail + office. Active pre-leasing.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">Pre-leasing + brand build · Anchor-tenant outreach · Investor desk</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">38%</div><div class="eyebrow text-ivory/50 mt-1">Leased</div></div>
+          <div><div class="numeral text-2xl text-amber">6M</div><div class="eyebrow text-ivory/50 mt-1">Active</div></div>
+          <div><div class="numeral text-2xl">₹34Cr</div><div class="eyebrow text-ivory/50 mt-1">Value</div></div>
+        </div>
+      </article>
+
+      <article class="bg-ink text-ivory p-7 flex flex-col justify-between min-h-[460px] relative overflow-hidden">
+        <div class="absolute -top-10 -right-10 w-48 h-48 arch opacity-60"></div>
+        <div class="relative">
+          <div class="eyebrow text-amber mb-5">Bhilai · Supela</div>
+          <h3 class="display text-3xl font-light mb-3">The Avenue Villas</h3>
+          <p class="text-ivory/70 text-sm leading-relaxed">Boutique villa community · 32 units, 4 BHK. NRI-targeted segment campaign live.</p>
+          <div class="eyebrow text-ivory/50 mt-5">Mandate scope</div>
+          <p class="text-xs text-ivory/65 mt-1">NRI funnel · Premium creative · Site-visit fly-in offers</p>
+        </div>
+        <div class="relative grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ivory/15">
+          <div><div class="numeral text-2xl">59%</div><div class="eyebrow text-ivory/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">8M</div><div class="eyebrow text-ivory/50 mt-1">Since launch</div></div>
+          <div><div class="numeral text-2xl">₹44Cr</div><div class="eyebrow text-ivory/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- UPCOMING -->
+    <div class="proj-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6 hidden" data-pane="upcoming">
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Bilaspur · Mungeli Road</div>
+          <h3 class="display text-3xl font-light mb-3">Vistara Skyline</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Mid-rise premium · 220 units. Mandate signed. Public launch — Q1 FY26.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">EOI</div><div class="eyebrow text-ink/50 mt-1">Phase live</div></div>
+          <div><div class="numeral text-2xl text-amber">312</div><div class="eyebrow text-ink/50 mt-1">Sign-ups · 4 wks</div></div>
+        </div>
+      </article>
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Raipur · Tatibandh</div>
+          <h3 class="display text-3xl font-light mb-3">Mahadev Square</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Mixed-use commercial · 1.4L sq.ft. Pre-leasing strategy under build.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">Pre-Launch</div><div class="eyebrow text-ink/50 mt-1">Stage</div></div>
+          <div><div class="numeral text-2xl text-amber">Q2</div><div class="eyebrow text-ink/50 mt-1">Open · FY26</div></div>
+        </div>
+      </article>
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Bhilai · Supela</div>
+          <h3 class="display text-3xl font-light mb-3">Greens by the Lake</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Villa community · 38 plots. Brand identity and launch film in production.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">Branding</div><div class="eyebrow text-ink/50 mt-1">Phase</div></div>
+          <div><div class="numeral text-2xl text-amber">Q3</div><div class="eyebrow text-ink/50 mt-1">Launch</div></div>
+        </div>
+      </article>
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Korba · Risdi</div>
+          <h3 class="display text-3xl font-light mb-3">Sai Sankalp Phase 2</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Affordable-premium plots · 142 units. Soft pricing test cohort live.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">Soft Test</div><div class="eyebrow text-ink/50 mt-1">Phase</div></div>
+          <div><div class="numeral text-2xl text-amber">Q2</div><div class="eyebrow text-ink/50 mt-1">Launch</div></div>
+        </div>
+      </article>
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Naya Raipur · Sector 22</div>
+          <h3 class="display text-3xl font-light mb-3">The Orchard — Phase 2</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Township continuation · 88 plots. Phase 1 sold out; Phase 2 EOI building.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">EOI</div><div class="eyebrow text-ink/50 mt-1">Phase</div></div>
+          <div><div class="numeral text-2xl text-amber">Q3</div><div class="eyebrow text-ink/50 mt-1">Launch</div></div>
+        </div>
+      </article>
+      <article class="border border-ink/20 bg-ivory2/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Bilaspur · Vyapar Vihar</div>
+          <h3 class="display text-3xl font-light mb-3">Vistara One — Retail</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">High-street retail · 24 shops + F&amp;B anchor. Anchor tenant outreach live.</p>
+        </div>
+        <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">Anchor</div><div class="eyebrow text-ink/50 mt-1">Phase</div></div>
+          <div><div class="numeral text-2xl text-amber">Q4</div><div class="eyebrow text-ink/50 mt-1">Launch</div></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- COMPLETED -->
+    <div class="proj-grid grid md:grid-cols-2 lg:grid-cols-3 gap-6 hidden" data-pane="completed">
+      <article class="bg-amber/10 border border-amber/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Bilaspur · Sendri</div>
+          <h3 class="display text-3xl font-light mb-3">Sai Maya Heights</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">120 units · 3 BHK premium. Sold out in 11 months from launch.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">100%</div><div class="eyebrow text-ink/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">11M</div><div class="eyebrow text-ink/50 mt-1">Window</div></div>
+          <div><div class="numeral text-2xl">₹118Cr</div><div class="eyebrow text-ink/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+      <article class="bg-amber/10 border border-amber/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Raipur · Shankar Nagar</div>
+          <h3 class="display text-3xl font-light mb-3">Avenue 32</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">High-street retail · 38 shops. Pre-leased 71% before handover.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">100%</div><div class="eyebrow text-ink/50 mt-1">Leased</div></div>
+          <div><div class="numeral text-2xl text-amber">14M</div><div class="eyebrow text-ink/50 mt-1">Window</div></div>
+          <div><div class="numeral text-2xl">₹54Cr</div><div class="eyebrow text-ink/50 mt-1">Value</div></div>
+        </div>
+      </article>
+      <article class="bg-amber/10 border border-amber/40 p-7 flex flex-col justify-between min-h-[460px]">
+        <div>
+          <div class="eyebrow text-amber mb-5">Naya Raipur · Sector 22</div>
+          <h3 class="display text-3xl font-light mb-3">The Orchard Plots</h3>
+          <p class="text-ink/70 text-sm leading-relaxed">Township plots · 64 units, Phase 1. CN model drove 70% bookings.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-8 pt-6 border-t border-ink/15">
+          <div><div class="numeral text-2xl">100%</div><div class="eyebrow text-ink/50 mt-1">Sold</div></div>
+          <div><div class="numeral text-2xl text-amber">8M</div><div class="eyebrow text-ink/50 mt-1">Window</div></div>
+          <div><div class="numeral text-2xl">₹38Cr</div><div class="eyebrow text-ink/50 mt-1">Booked</div></div>
+        </div>
+      </article>
+    </div>
+
+    <p class="mt-12 text-xs text-ink/50 max-w-2xl">
+      ∎ Project names and figures shown are representative of mandate engagements. Specific project performance is shared with prospective developer partners under NDA.
+    </p>
+  </div>
+</section>
+
+<!-- Case study highlight -->
+<section class="bg-ink text-ivory py-20 md:py-32">
+  <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5">
+        <div class="aspect-square arch w-full grid place-items-center">
+          <span class="display text-amber/70 text-2xl">Case Study</span>
+        </div>
+      </div>
+      <div class="lg:col-span-7">
+        <div class="eyebrow text-amber mb-5">∎ Featured Case Study · Sai Maya Heights</div>
+        <h2 class="display text-3xl md:text-5xl font-light leading-[1.1] mb-8">
+          A 120-unit premium tower. <span class="italic">11 months to sell-out.</span>
+        </h2>
+        <div class="space-y-5 text-ivory/80 leading-relaxed">
+          <p>The developer had launched 6 months prior and was sitting at 22% inventory cleared. The product was right. The pricing was right. The selling system was the bottleneck. Vision Vistara took mandate in Month 7.</p>
+          <p>We rebuilt the funnel: replaced the broker spaghetti with a 14-CP curated network paid in 7 days, ran a pricing test that pushed ASP up 4% on top floors, rebuilt creative around lifestyle + connectivity rather than amenities, and launched a 60-day site-visit-incentive campaign.</p>
+          <p>By Month 11, the tower was sold out. The developer ran the same playbook on Phase 2.</p>
+        </div>
+        <div class="grid grid-cols-3 gap-6 mt-10 pt-8 border-t border-ivory/15">
+          <div><div class="numeral text-3xl text-amber">+78%</div><div class="eyebrow text-ivory/50 mt-2">Sell-through<br/>delta</div></div>
+          <div><div class="numeral text-3xl text-amber">11M</div><div class="eyebrow text-ivory/50 mt-2">From mandate<br/>to last unit</div></div>
+          <div><div class="numeral text-3xl text-amber">₹118Cr</div><div class="eyebrow text-ivory/50 mt-2">Booked<br/>value</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-ink2 text-ivory border-t border-ivory/10 pt-16 pb-8">
+  <div class="max-w-[1400px] mx-auto px-5 md:px-10">
+
+    <div class="grid md:grid-cols-12 gap-10 mb-16">
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-8 h-8 bg-ivory grid place-items-center"><div class="w-3 h-3 border border-ink rotate-45"></div></div>
+          <div class="display text-2xl font-medium">Vision Vistara</div>
+        </div>
+        <p class="display text-2xl md:text-3xl font-light leading-snug max-w-md">
+          The Growth Engine for Real Estate Developers — built in Bilaspur, run across Chhattisgarh.
+        </p>
+        <div class="flex gap-3 mt-8">
+          <a href="#" class="w-10 h-10 border border-ivory/20 grid place-items-center hover:border-amber hover:text-amber transition" aria-label="LinkedIn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="#" class="w-10 h-10 border border-ivory/20 grid place-items-center hover:border-amber hover:text-amber transition" aria-label="Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="w-10 h-10 border border-ivory/20 grid place-items-center hover:border-amber hover:text-amber transition" aria-label="WhatsApp">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="eyebrow text-ivory/50 mb-4">Explore</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="about.html"    class="hover:text-amber">About</a></li>
+          <li><a href="services.html" class="hover:text-amber">Services</a></li>
+          <li><a href="projects.html" class="hover:text-amber">Projects</a></li>
+          <li><a href="builders.html" class="hover:text-amber">For Builders</a></li>
+          <li><a href="contact.html"  class="hover:text-amber">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="eyebrow text-ivory/50 mb-4">Mandate</div>
+        <ul class="space-y-2 text-sm">
+          <li><a href="services.html#mandate"   class="hover:text-amber">Mandate Sales</a></li>
+          <li><a href="services.html#marketing" class="hover:text-amber">Project Marketing</a></li>
+          <li><a href="services.html#leads"     class="hover:text-amber">Lead Engine</a></li>
+          <li><a href="services.html#cn"        class="hover:text-amber">Channel Network</a></li>
+          <li><a href="services.html#data"      class="hover:text-amber">Data &amp; Analytics</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-3">
+        <div class="eyebrow text-ivory/50 mb-4">Office</div>
+        <p class="text-sm text-ivory/75 leading-relaxed">
+          Vyapar Vihar Road,<br/>
+          Bilaspur, Chhattisgarh — 495001<br/>
+          <a class="hover:text-amber" href="mailto:hello@visionvistara.com">hello@visionvistara.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="border-t border-ivory/10 pt-6 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs text-ivory/50">
+      <div>© <span id="yr">2026</span> Vision Vistara. All rights reserved.</div>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-amber">Privacy</a>
+        <a href="#" class="hover:text-amber">Terms</a>
+        <a href="#" class="hover:text-amber">RERA Disclosures</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

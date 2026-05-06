@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"d:\\\\Frontend Projects\\\\iKey Projects\\\\vision-vistara-new\")",
+      "Bash(dir \"d:\\\\Frontend Projects\\\\iKey Projects\\\\vision-vistara-new\\\\src\")",
+      "Bash(dir \"d:\\\\Frontend Projects\\\\iKey Projects\\\\vision-vistara-new\\\\src\\\\html\")",
+      "Bash(npm install *)"
+    ]
+  }
+}
